@@ -8,7 +8,7 @@
  root.innerHTML=list.map(r=>{
    const links=r.links||{};
    const hrefs=Object.entries(links).filter(([k,v])=>v&&platformNames[k]).map(([k,v])=>'<a href="'+esc(v)+'" target="_blank" rel="noopener noreferrer">'+platformNames[k]+'</a>').join('');
-   const fallback='<a href="https://open.spotify.com/artist/1bJPpG5oB0hNvNNDUs1uAC" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://music.apple.com/ng/artist/kharvie/6781999179" target="_blank" rel="noopener noreferrer">Apple Music</a><a href="https://youtube.com/@kharvie-m" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://audiomack.com/kharvie" target="_blank" rel="noopener noreferrer">Audiomack</a>';
+   const fallback='<a href="https://open.spotify.com/artist/1bJPgP5oB0hNvNNDUs1uAC" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://music.apple.com/ng/artist/kharvie/6781999179" target="_blank" rel="noopener noreferrer">Apple Music</a><a href="https://youtube.com/@kharvie-m" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://audiomack.com/kharvie" target="_blank" rel="noopener noreferrer">Audiomack</a>';
    const artwork=r.artwork?'<img src="'+esc(r.artwork)+'" alt="'+esc(r.title)+' by Kharvie" loading="lazy" decoding="async">':'<div class="artwork-placeholder"><div><span>Kharvie · Official Release</span><strong>'+esc(r.title)+'</strong></div></div>';
    return '<article class="release">'+artwork+'<div class="copy"><div class="eyebrow">'+(r.releaseDate?'Release · '+esc(r.releaseDate):'Kharvie · Catalogue')+'</div><h2>'+esc(r.title)+'</h2><p>Official release by Kharvie. Choose a streaming destination below.</p><div class="links">'+(hrefs||fallback)+'</div></div></article>';
  }).join('');
