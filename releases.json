@@ -1,6 +1,6 @@
 {
   "artist": "Kharvie",
-  "updatedAt": "2026-12-08T12:25:50.110875+00:00",
+  "updatedAt": "2026-12-08T23:40:57.932940+00:00",
   "source": "Apple/iTunes Search",
   "releases": [
     {
@@ -14,19 +14,6 @@
       "explicit": false,
       "links": {
         "apple": "https://music.apple.com/ng/album/my-temprature/6844491428?i=6844491429&uo=4"
-      }
-    },
-    {
-      "title": "Temprature",
-      "artist": "Kharvie",
-      "releaseDate": "2026-12-07",
-      "genre": "Afro-Beat",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/75/42/807542b3-e9e4-8cf3-f792-0bf15b708789/artwork.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ng/album/temprature/6844377376?i=6844377377&uo=4",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/f7/c6/a1f7c6e6-ae04-0618-1747-6a0b2c39e050/mzaf_13700974488759351799.plus.aac.p.m4a",
-      "explicit": false,
-      "links": {
-        "apple": "https://music.apple.com/ng/album/temprature/6844377376?i=6844377377&uo=4"
       }
     },
     {
