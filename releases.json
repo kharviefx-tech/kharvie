@@ -1,34 +1,8 @@
 {
   "artist": "Kharvie",
-  "updatedAt": "2026-12-13T16:38:05.180916+00:00",
+  "updatedAt": "2026-12-14T06:44:41.691306+00:00",
   "source": "Apple/iTunes Search",
   "releases": [
-    {
-      "title": "Hustle",
-      "artist": "Kharvie",
-      "releaseDate": "2026-12-10",
-      "genre": "R&B/Soul",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/5a/24/625a2436-9a1f-aa8d-7db9-f715e1672841/artwork.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ng/album/hustle/6845526288?i=6845526289&uo=4",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/c9/d1/3fc9d138-9db5-8ed8-7798-57fe3d36c2fb/mzaf_119820379589294194.plus.aac.p.m4a",
-      "explicit": false,
-      "links": {
-        "apple": "https://music.apple.com/ng/album/hustle/6845526288?i=6845526289&uo=4"
-      }
-    },
-    {
-      "title": "Temprature",
-      "artist": "Kharvie",
-      "releaseDate": "2026-12-08",
-      "genre": "R&B/Soul",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/3d/ed/813ded7b-8ee6-b371-c269-94f0198f94d1/artwork.jpg/1200x1200bb.jpg",
-      "appleUrl": "https://music.apple.com/ng/album/temprature/6844491428?i=6844491429&uo=4",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/25/71/162571ee-fb0c-5e7f-bf5b-bb3c4558c8d9/mzaf_11301550992468827552.plus.aac.p.m4a",
-      "explicit": false,
-      "links": {
-        "apple": "https://music.apple.com/ng/album/temprature/6844491428?i=6844491429&uo=4"
-      }
-    },
     {
       "title": "Holla",
       "artist": "Kharvie",
